@@ -1,268 +1,179 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wendi Wildiansyah | Strategic Leader</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Recommendation: Sora (Heading/Tech) & Inter (Body/Readability) -->
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        heading: ['Sora', 'sans-serif'],
-                        accent: ['Instrument Serif', 'serif'],
-                    },
-                    colors: {
-                        deepBlack: '#080808',
-                        cardGray: '#121212',
-                        accentRed: '#B91C1C', 
-                        mutedText: '#94A3B8',
-                        softWhite: '#F1F5F9'
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        html { scroll-behavior: smooth; }
-        body { background-color: #080808; color: #F1F5F9; }
-        
-        .fade-in { animation: fadeIn 1s ease-out; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-
-        .bento-card {
-            background: #121212;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.4s ease;
-        }
-
-        .bento-card:hover {
-            border-color: rgba(185, 28, 28, 0.4);
-            background: #161616;
-        }
-
-        .text-balanced { text-wrap: balance; }
-        
-        .nav-blur {
-            background: rgba(8, 8, 8, 0.7);
-            backdrop-filter: saturate(180%) blur(20px);
-        }
-
-        .skill-badge {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 8px 16px;
-            border-radius: 12px;
-            font-size: 11px;
-            font-weight: 600;
-            color: #94A3B8;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            transition: all 0.3s ease;
-        }
-
-        .skill-badge:hover {
-            border-color: #B91C1C;
-            color: #F1F5F9;
-            background: rgba(185, 28, 28, 0.1);
-        }
-    </style>
-</head>
-<body class="font-sans antialiased">
-
-    <!-- Navbar Minimalis -->
-    <nav class="fixed top-0 w-full z-[100] px-6 py-6">
-        <div class="max-w-6xl mx-auto flex justify-between items-center nav-blur px-8 py-4 rounded-3xl border border-white/5">
-            <div class="font-heading font-bold text-lg tracking-tight">
-                WENDI<span class="text-accentRed">.</span>
-            </div>
-            <div class="hidden md:flex gap-10 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-mutedText">
-                <a href="#about" class="hover:text-white transition">Story</a>
-                <a href="#work" class="hover:text-white transition">Experience</a>
-                <a href="#skills" class="hover:text-white transition">Expertise</a>
-            </div>
-            <a href="mailto:Wendijr96@gmail.com" class="font-heading text-[11px] bg-softWhite text-deepBlack px-5 py-2 rounded-full font-bold hover:bg-accentRed hover:text-white transition uppercase tracking-widest">
-                Hubungi Saya
-            </a>
-        </div>
-    </nav>
-
-    <main class="max-w-6xl mx-auto px-6 pt-40 pb-20">
-        
-        <!-- Hero Section -->
-        <section class="mb-20 fade-in text-center md:text-left">
-            <div class="max-w-4xl">
-                <span class="font-heading text-accentRed font-bold tracking-[0.3em] text-[10px] uppercase mb-4 block text-center md:text-left">The Adaptable Leader</span>
-                <h1 class="font-heading text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-8 text-balanced text-softWhite">
-                    Belajar dari <span class="font-accent italic font-normal text-mutedText">Masa Lalu</span>,<br> Mengeksekusi <span class="text-softWhite">Masa Depan.</span>
-                </h1>
-                <p class="font-sans text-mutedText text-lg md:text-xl max-w-3xl leading-relaxed font-normal mx-auto md:mx-0">
-                    Bagi saya, sejarah bukan sekadar menghafal angka tahun, melainkan cara untuk tidak mengulangi kesalahan yang sama di masa depan. Sebagai <span class="text-softWhite font-medium">Strategic Leader</span>, saya memanfaatkan teknologi untuk efisiensi maksimal, tanpa pernah melupakan bahwa <span class="text-softWhite font-medium">integritas dan nurani manusia</span> adalah kendali utamanya.
-                </p>
-            </div>
-        </section>
-
-        <!-- Bento Grid: The Narrative -->
-        <section id="about" class="grid grid-cols-1 md:grid-cols-12 gap-4 mb-4">
-            
-            <!-- Philosophy Card -->
-            <div class="md:col-span-12 lg:col-span-8 bento-card p-10 md:p-12 rounded-[2.5rem] flex flex-col justify-center relative overflow-hidden group">
-                <div class="absolute -right-20 -bottom-20 opacity-[0.02] group-hover:opacity-[0.05] transition-opacity duration-700">
-                    <svg width="400" height="400" fill="white" viewBox="0 0 24 24"><path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></svg>
-                </div>
-                <h3 class="font-heading text-3xl font-bold mb-6 text-softWhite italic font-accent">Narasi Saya</h3>
-                <div class="space-y-4">
-                    <p class="text-mutedText text-lg leading-relaxed">
-                        "Sejarah mengajarkan saya untuk melihat pola. Saya meyakini bahwa kegagalan di masa depan bersifat opsional jika kita bersedia belajar dari masa lalu. Di era sekarang, saya memandang <span class="text-softWhite">Teknologi</span> sebagai asisten terbaik untuk akselerasi kerja, namun <span class="text-softWhite">Integritas</span> adalah nilai yang tidak akan pernah bisa digantikan oleh robot atau AI mana pun."
-                    </p>
-                    <p class="text-mutedText text-lg leading-relaxed">
-                        Hal tersebut menjadi alasan mengapa di setiap posisi kepemimpinan saya—termasuk saat diberikan kepercayaan penuh dalam operasional—saya selalu membawa dua prinsip utama: <span class="text-accentRed font-bold">Integritas Tanpa Kompromi</span> dan <span class="text-softWhite">Kepribadian yang Baik</span>. Karena pemimpin yang kompeten bukan hanya soal kepandaian teknis, melainkan sejauh mana ia dapat dipercaya.
-                    </p>
-                </div>
-            </div>
-
-            <!-- GPA Card -->
-            <div class="md:col-span-6 lg:col-span-4 bento-card p-10 rounded-[2rem] flex flex-col items-center justify-center text-center">
-                <span class="font-heading text-[10px] font-bold text-mutedText tracking-[0.2em] uppercase mb-2">Academic Record</span>
-                <div class="font-heading text-7xl font-extrabold text-softWhite tracking-tighter">3.63</div>
-                <p class="font-accent italic text-lg text-accentRed mt-2 text-softWhite">History Education Grad</p>
-            </div>
-        </section>
-
-        <!-- Skill Stack Section (NEW) -->
-        <section id="skills" class="mb-20">
-            <h3 class="font-heading text-2xl font-bold mb-8 flex items-center gap-3 text-softWhite">
-                <span class="w-6 h-[2px] bg-accentRed"></span>
-                Expertise Ecosystem
-            </h3>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <!-- Educational Foundation -->
-                <div class="bento-card p-8 rounded-[2rem]">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 bg-accentRed/10 rounded-lg text-accentRed">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-                        </div>
-                        <h4 class="font-heading font-bold text-sm tracking-widest uppercase">Foundational</h4>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge">Classroom Management</span>
-                        <span class="skill-badge">Lesson Planning</span>
-                        <span class="skill-badge">Student Assessment</span>
-                        <span class="skill-badge">Educational Technology</span>
-                    </div>
-                </div>
-
-                <!-- Strategic Operations -->
-                <div class="bento-card p-8 rounded-[2rem]">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 bg-accentRed/10 rounded-lg text-accentRed">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-                        </div>
-                        <h4 class="font-heading font-bold text-sm tracking-widest uppercase">Operations</h4>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge">Operational Leadership</span>
-                        <span class="skill-badge">Sales & Upselling</span>
-                        <span class="skill-badge">Cross-functional Adaptability</span>
-                        <span class="skill-badge">Administration & Data Entry</span>
-                        <span class="skill-badge">Microsoft Office</span>
-                        <span class="skill-badge">Payroll Administration</span>
-                    </div>
-                </div>
-
-                <!-- Digital & AI -->
-                <div class="bento-card p-8 rounded-[2rem]">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 bg-accentRed/10 rounded-lg text-accentRed">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                        </div>
-                        <h4 class="font-heading font-bold text-sm tracking-widest uppercase">Tech-Ready</h4>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge">AI Implementation</span>
-                        <span class="skill-badge">Tech-Adaptability</span>
-                        <span class="skill-badge">Critical Thinking</span>
-                        <span class="skill-badge">Digital Content Creation</span>
-                        <span class="skill-badge">Graphic Design</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Timeline -->
-        <section id="work" class="grid grid-cols-1 md:grid-cols-12 gap-4 mb-20">
-            <div class="md:col-span-12 lg:col-span-12 bento-card p-10 rounded-[2rem]">
-                <h3 class="font-heading text-xl font-bold mb-10 flex items-center gap-3 text-softWhite">
-                    <span class="w-6 h-[2px] bg-accentRed"></span>
-                    Dampak & Kepercayaan
-                </h3>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                    <!-- Syahira Carwash -->
-                    <div class="relative pl-8 border-l border-white/10">
-                        <div class="absolute -left-[5px] top-1.5 w-[9px] h-[9px] bg-accentRed rounded-full shadow-[0_0_10px_rgba(185,28,28,0.8)]"></div>
-                        <div class="flex flex-col md:flex-row justify-between items-start mb-2">
-                            <div>
-                                <h4 class="font-heading font-bold text-lg text-softWhite">Leader Backup & Admin (Orang Kepercayaan)</h4>
-                                <p class="text-xs text-accentRed font-semibold mt-1 uppercase tracking-wider">Syahira Carwash • Present</p>
-                            </div>
-                        </div>
-                        <p class="text-sm text-mutedText leading-relaxed mt-4">
-                            Menjadi <span class="text-softWhite font-medium border-b border-accentRed/30">titik tumpu kepercayaan manajemen</span> dalam mengelola data krusial, audit keuangan, dan payroll. Integritas saya pastikan tetap terjaga sambil mendongkrak omzet <span class="text-softWhite font-semibold">Rp6 Juta/Minggu</span> melalui strategi upselling yang sistematis.
-                        </p>
-                    </div>
-
-                    <!-- Geprekinaja -->
-                    <div class="relative pl-8 border-l border-white/10">
-                        <div class="absolute -left-[5px] top-1.5 w-[9px] h-[9px] bg-white/20 rounded-full"></div>
-                        <div class="flex flex-col md:flex-row justify-between items-start mb-2">
-                            <div>
-                                <h4 class="font-heading font-bold text-lg text-softWhite/80">Team Leader</h4>
-                                <p class="text-xs text-mutedText font-semibold mt-1 uppercase tracking-wider">Geprekinaja Sidoarjo • 2025</p>
-                            </div>
-                        </div>
-                        <p class="text-sm text-mutedText leading-relaxed mt-2">
-                            Membuktikan gaya kepemimpinan yang asertif dan personalitas yang baik dalam memimpin dua cabang sekaligus, menghasilkan kenaikan profit <span class="text-softWhite/80 font-medium">40%</span>.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Final CTA -->
-        <section class="grid grid-cols-1 md:grid-cols-12 gap-4">
-            <div class="md:col-span-12 bento-card p-10 md:p-16 rounded-[3rem] text-center overflow-hidden relative">
-                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,_rgba(185,28,28,0.1)_0%,_transparent_70%)]"></div>
-                <h2 class="font-heading text-3xl md:text-5xl font-extrabold mb-8 relative z-10 tracking-tight text-balanced text-softWhite">Mencari pemimpin yang <br> <span class="italic font-accent text-accentRed text-4xl md:text-6xl">benar-benar</span> dapat dipercaya?</h2>
-                <div class="flex flex-wrap justify-center gap-3 mb-12 relative z-10">
-                    <span class="px-4 py-2 bg-white/5 rounded-full text-[10px] font-bold tracking-widest uppercase text-mutedText border border-white/5">High Integrity</span>
-                    <span class="px-4 py-2 bg-white/5 rounded-full text-[10px] font-bold tracking-widest uppercase text-mutedText border border-white/5">Human-Centric Tech</span>
-                    <span class="px-4 py-2 bg-white/10 rounded-full text-[10px] font-bold tracking-widest uppercase text-softWhite italic border border-white/10">Trusted Partner</span>
-                    <span class="px-4 py-2 bg-white/5 rounded-full text-[10px] font-bold tracking-widest uppercase text-mutedText border border-white/5">Strategic Leader</span>
-                </div>
-                <a href="mailto:Wendijr96@gmail.com" class="relative z-10 inline-flex items-center gap-4 group">
-                    <span class="font-heading font-extrabold text-lg border-b-2 border-white pb-1 group-hover:text-accentRed group-hover:border-accentRed transition uppercase text-softWhite">Mulai Diskusi</span>
-                    <div class="w-10 h-10 bg-softWhite text-deepBlack rounded-full flex items-center justify-center group-hover:bg-accentRed group-hover:text-white transition">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="py-20 border-t border-white/5 px-6 text-center">
-        <div class="font-heading font-bold text-lg mb-2 text-mutedText opacity-30 tracking-widest uppercase">Wendi Wildiansyah</div>
-        <!-- Menampilkan email secara eksplisit -->
-        <a href="mailto:Wendijr96@gmail.com" class="font-sans text-xs text-accentRed/60 hover:text-accentRed transition mb-6 block font-medium">Wendijr96@gmail.com</a>
-        <p class="font-sans text-[9px] text-mutedText font-medium uppercase tracking-[0.6em] opacity-40">
-            Heritage • Technology • Leadership • Integrity
-        </p>
-    </footer>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>KFH Kota Tasikmalaya – Komunitas Pemburu Sinyal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet"><style>
+:root{--bg:#f5eedf;--ink:#12281f;--card:#fffaf0;--fox:#d9692a;--gold:#c9a24f;--sage:#8fae9a;--mint:#7fd1a8;--on:#12281f;--line:color-mix(in srgb,var(--ink) 20%,transparent);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a15;--ink:#efe6d2;--card:#14291f}}
+:root[data-theme="dark"]{--bg:#0c1a15;--ink:#efe6d2;--card:#14291f}
+*{box-sizing:border-box}
+html{height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.65 Jost,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0;font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;max-width:1080px;margin:0 auto;padding:10px 20px}
+.logo{display:flex;align-items:center;gap:8px;font:700 1.1rem "Playfair Display",Georgia,serif;text-decoration:none;color:var(--ink)}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+nav a{white-space:nowrap;padding:6px 13px;border-radius:99px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.93rem}
+nav a:hover{background:color-mix(in srgb,var(--gold) 35%,transparent)}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+.btn{display:inline-block;background:var(--fox);color:#fff8ea;border:1px solid var(--line);border-radius:99px;padding:10px 22px;font-family:inherit;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;box-shadow:0 8px 22px -10px rgba(18,40,31,.5);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:var(--gold);color:var(--on)}
+.btn.sm{padding:6px 14px;font-size:.88rem}
+.hero{position:relative;overflow:hidden;padding:48px 0 70px}
+.contour{position:absolute;inset:0;width:100%;height:100%;opacity:.13;color:var(--ink)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);padding:5px 14px;border-radius:99px;font-weight:600;font-size:.78rem;letter-spacing:.12em}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--fox);animation:blink 1s infinite}
+.hero h1{font-size:clamp(2.3rem,6vw,4.1rem);margin:16px 0}
+.hero h1 em{color:var(--fox)}
+.lead{font-size:1.12rem;max-width:34em;margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.meter{display:flex;align-items:flex-end;gap:4px;height:40px;margin-top:26px}
+.meter b{width:7px;border-radius:4px;background:var(--gold);height:15%;animation:eq 1.2s ease-in-out infinite}
+.meter span{align-self:center;margin-left:10px;font:500 .78rem ui-monospace,monospace;letter-spacing:.1em;opacity:.7}
+.radar{position:relative;max-width:420px;width:100%;margin:auto}
+.radar>svg{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 20px rgba(18,40,31,.35))}
+.sweep{animation:spin 6s linear infinite;transform-origin:200px 200px}
+.ping{animation:ping 2s ease-out infinite;transform-origin:268px 128px}
+.chip{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-weight:500;font-size:.82rem;box-shadow:0 8px 20px -10px rgba(18,40,31,.5);animation:float 4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@keyframes eq{50%{height:100%}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{from{transform:scale(.6);opacity:.9}to{transform:scale(2.6);opacity:0}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes roll{to{transform:translateX(-50%)}}
+.ticker{background:#12281f;color:#e8d3a0;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:9px 0;font:500 .85rem ui-monospace,monospace;letter-spacing:.12em;animation:roll 30s linear infinite}
+section{padding:60px 0}
+.phead{position:relative;overflow:hidden;padding:48px 0 36px;border-bottom:1px solid var(--line)}
+.phead .wrap{position:relative}
+.phead h1{font-size:clamp(2rem,5vw,3.2rem)}
+.phead p{margin:8px 0 0;max-width:36em;opacity:.8}
+.head{margin-bottom:26px}
+.head h2{font-size:clamp(1.6rem,3.6vw,2.4rem)}
+.head h2 em{color:var(--fox)}
+.head p{margin:6px 0 0;opacity:.75}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 30px -16px rgba(18,40,31,.4);display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:1.15rem}
+.tag{align-self:flex-start;background:var(--sage);color:var(--on);border-radius:99px;padding:0 11px;font-size:.74rem;font-weight:600;letter-spacing:.04em}
+.tag.f{background:var(--fox);color:#fff8ea}.tag.g{background:var(--gold)}
+.thumb{height:92px;border-radius:12px;display:grid;place-items:center;font-size:2.4rem;background:color-mix(in srgb,var(--sage) 30%,var(--card))}
+.price{font:700 1.3rem "Playfair Display",Georgia,serif;color:var(--fox)}
+.muted{font-size:.88rem;opacity:.75;margin:0}
+.alt-bg{background:color-mix(in srgb,var(--sage) 20%,var(--bg));border-block:1px solid var(--line)}
+.num{font:700 2.2rem "Playfair Display",Georgia,serif;color:var(--fox);line-height:1}
+.reg{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.9rem;display:grid;gap:4px}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+input:focus,select:focus{outline:2px solid var(--fox);outline-offset:2px}
+#ok{display:none;background:var(--gold);color:var(--on);border-radius:12px;padding:12px;font-weight:500}
+.perks{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.perks li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.ev{flex-direction:row;align-items:center;gap:16px}
+.date{flex:none;width:64px;text-align:center;background:var(--ink);color:var(--bg);border-radius:14px;padding:8px 0;font:700 1.4rem/1 "Playfair Display",Georgia,serif}
+.date small{display:block;font:500 .68rem Jost,sans-serif;letter-spacing:.12em;margin-top:3px;color:var(--gold)}
+.code{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.code div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.92rem}
+.code b{display:block;font:700 1.3rem "Playfair Display",Georgia,serif;color:var(--fox)}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#12281f;color:#f1e8d6;border-radius:20px;padding:22px 26px}
+.banner h3{color:#e8d3a0}
+footer{background:#12281f;color:#e8d3a0;padding:34px 0;text-align:center}
+footer p{margin:4px 0}
+.page[hidden],.mem[hidden]{display:none}
+.mem{align-items:center;text-align:center}
+.mem .tag{align-self:center}
+.ava{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:700 1.5rem "Playfair Display",Georgia,serif;color:#fff8ea;background:var(--fox)}
+.ava.a2{background:#2f5d50}.ava.a3{background:var(--gold);color:var(--on)}
+.search{max-width:420px;margin-bottom:24px}
+@media (max-width:820px){.hero .wrap,.reg{grid-template-columns:1fr}.radar{max-width:330px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mini" viewBox="0 0 40 40"><path d="M4 22A16 16 0 0 1 36 22Q32 27 28 22Q24 27 20 22Q16 27 12 22Q8 27 4 22Z" fill="#d9692a" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 22V33q0 4-4 4t-3-3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol></svg><header class="top"><div class="bar"><a class="logo" href="#beranda"><svg><use href="#mini"/></svg>KFH Tasikmalaya</a><nav aria-label="Menu utama"><a href="#beranda" data-p="beranda">Beranda</a><a href="#anggota" data-p="anggota">Anggota</a><a href="#registrasi" data-p="registrasi">Registrasi</a><a href="#berita" data-p="berita">Berita</a><a href="#promosi" data-p="promosi">Promosi Barang</a><a href="#agenda" data-p="agenda">Agenda &amp; Lelang</a><a href="#panduan" data-p="panduan">Panduan Rubah</a></nav><a class="btn sm alt" href="#registrasi">Gabung</a></div></header><main><div class="page" data-p="beranda" hidden>
+<div class="hero"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><div>
+<span class="badge"><i></i>LIVE · BURU RUBAH</span>
+<h1>Lacak sinyal, temukan sang <em>rubah.</em></h1>
+<p class="lead">Rumah para pemburu pemancar tersembunyi di Kota Tasikmalaya. Dari lereng Galunggung sampai sudut kota, kita berburu sinyal bareng-bareng. Rame, rukun, rapi.</p>
+<div class="cta"><a class="btn" href="#registrasi">Daftar Jadi Pemburu</a><a class="btn alt" href="#agenda">Jadwal Lomba</a></div>
+<div class="meter" id="meter" aria-hidden="true"><span>RSSI</span></div></div><div class="radar"><svg viewBox="0 0 400 400" role="img" aria-label="Layar radar pelacak sinyal dengan rubah tersembunyi di arah 41 derajat">
+<circle cx="200" cy="200" r="190" fill="#0f2a21" stroke="#c9a24f" stroke-width="4"/>
+<g fill="none" stroke="#7fd1a8" stroke-opacity=".4" stroke-width="1.5"><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="95"/><circle cx="200" cy="200" r="50"/><path d="M200 10V390M10 200H390"/></g>
+<g fill="#7fd1a8" font-family="ui-monospace,monospace" font-size="14" text-anchor="middle"><text x="200" y="32">N</text><text x="372" y="205">E</text><text x="200" y="378">S</text><text x="28" y="205">W</text></g>
+<g class="sweep"><path d="M200 200L200 10A190 190 0 0 1 335 65Z" fill="#7fd1a8" fill-opacity=".2"/><path d="M200 200V10" stroke="#7fd1a8" stroke-width="2"/></g>
+<path d="M200 200L268 128" stroke="#e8d3a0" stroke-width="2" stroke-dasharray="6 5"/>
+<circle class="ping" cx="268" cy="128" r="12" fill="none" stroke="#d9692a" stroke-width="3"/>
+<text x="268" y="136" font-size="26" text-anchor="middle">🦊</text>
+<text x="300" y="104" fill="#e8d3a0" font-family="ui-monospace,monospace" font-size="12">BRG 041°</text>
+<circle cx="130" cy="262" r="5" fill="#7fd1a8"/>
+<use href="#mini" x="178" y="178" width="44" height="44" style="color:#e8d3a0"/>
+</svg>
+<span class="chip" style="left:-3%;top:12%">☂️ Payung Geulis</span>
+<span class="chip" style="right:-2%;bottom:20%;animation-delay:1s">🌋 Galunggung</span>
+<span class="chip" style="left:4%;bottom:6%;animation-delay:2s">🧭 Sektor Kota</span></div></div></div>
+<div class="ticker" aria-hidden="true"><div>CQ CQ · FOX HUNT TASIKMALAYA · TANGKAP SINYALNYA · BEARING 041° · KFH KOTA TASIKMALAYA · 73 · CQ CQ · FOX HUNT TASIKMALAYA · TANGKAP SINYALNYA · BEARING 041° · KFH KOTA TASIKMALAYA · 73 · </div></div>
+<section><div class="wrap"><div class="head"><h2>Cara <em>berburunya</em></h2><p>Tiga langkah sederhana ala pemburu sinyal.</p></div>
+<div class="grid">
+<div class="card"><span class="num">01</span><h3>Sembunyikan</h3><p class="muted">Panitia menyembunyikan pemancar kecil (sang rubah) di area lomba.</p></div>
+<div class="card"><span class="num">02</span><h3>Lacak</h3><p class="muted">Bawa HT dan antena arah, putar badan, cari arah sinyal terkuat.</p></div>
+<div class="card"><span class="num">03</span><h3>Temukan</h3><p class="muted">Ambil bearing dari beberapa titik, lalu dekati sampai rubah ketemu.</p></div>
+</div></div></section>
+<section class="alt-bg"><div class="wrap"><div class="head"><h2>Pengurus <em>&amp; anggota</em></h2><p>Sebagian wajah komunitas kami (data contoh).</p></div><div class="grid"><div class="card mem"><div class="ava">D</div><h3>Dede Sutisna</h3><span class="tag f">Ketua</span><p class="muted">📍 Cihideung</p><p class="muted">📻 HT &amp; antena Yagi</p></div><div class="card mem"><div class="ava a2">R</div><h3>Rani Marlina</h3><span class="tag f">Wakil Ketua</span><p class="muted">📍 Tawang</p><p class="muted">📻 HT dual band</p></div><div class="card mem"><div class="ava a3">F</div><h3>Fajar Nugraha</h3><span class="tag f">Sekretaris</span><p class="muted">📍 Cipedes</p><p class="muted">📻 Rig mobile</p></div><div class="card mem"><div class="ava">S</div><h3>Siti Aisyah</h3><span class="tag f">Bendahara</span><p class="muted">📍 Indihiang</p><p class="muted">📻 HT dual band</p></div></div><p style="margin:26px 0 0"><a class="btn" href="#anggota">Lihat Semua Anggota</a></p></div></section>
+<section><div class="wrap"><div class="banner"><div><h3>Lomba berikutnya: 17 Januari 2027</h3><p class="muted" style="color:#f1e8d6">Fox Hunt FKHI tingkat kota (tanggal contoh).</p></div><a class="btn" href="#agenda">Lihat Agenda</a></div></div></section>
+</div><div class="page" data-p="anggota" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Daftar <em>Anggota</em></h1><p>Seluruh pengurus dan anggota KFH Kota Tasikmalaya. Data contoh, silakan ganti dengan data asli.</p></div></div>
+<section><div class="wrap"><input class="search" id="cari" type="search" placeholder="Cari nama, jabatan, atau kecamatan" aria-label="Cari anggota"><div class="grid" id="alist"><div class="card mem"><div class="ava">D</div><h3>Dede Sutisna</h3><span class="tag f">Ketua</span><p class="muted">📍 Cihideung</p><p class="muted">📻 HT &amp; antena Yagi</p></div><div class="card mem"><div class="ava a2">R</div><h3>Rani Marlina</h3><span class="tag f">Wakil Ketua</span><p class="muted">📍 Tawang</p><p class="muted">📻 HT dual band</p></div><div class="card mem"><div class="ava a3">F</div><h3>Fajar Nugraha</h3><span class="tag f">Sekretaris</span><p class="muted">📍 Cipedes</p><p class="muted">📻 Rig mobile</p></div><div class="card mem"><div class="ava">S</div><h3>Siti Aisyah</h3><span class="tag f">Bendahara</span><p class="muted">📍 Indihiang</p><p class="muted">📻 HT dual band</p></div><div class="card mem"><div class="ava a2">A</div><h3>Asep Hidayat</h3><span class="tag f">Seksi Lomba</span><p class="muted">📍 Mangkubumi</p><p class="muted">📻 Yagi 3 elemen</p></div><div class="card mem"><div class="ava a3">N</div><h3>Nurul Fadilah</h3><span class="tag">Anggota</span><p class="muted">📍 Kawalu</p><p class="muted">📻 HT</p></div><div class="card mem"><div class="ava">R</div><h3>Rizki Ramdani</h3><span class="tag">Anggota</span><p class="muted">📍 Bungursari</p><p class="muted">📻 Handy CB</p></div><div class="card mem"><div class="ava a2">Y</div><h3>Yusuf Maulana</h3><span class="tag">Anggota</span><p class="muted">📍 Purbaratu</p><p class="muted">📻 HT</p></div><div class="card mem"><div class="ava a3">L</div><h3>Lina Herlina</h3><span class="tag">Anggota</span><p class="muted">📍 Tamansari</p><p class="muted">📻 Rig mobile</p></div><div class="card mem"><div class="ava">B</div><h3>Budi Santoso</h3><span class="tag">Anggota</span><p class="muted">📍 Cibeureum</p><p class="muted">📻 HT</p></div><div class="card mem"><div class="ava a2">D</div><h3>Dewi Lestari</h3><span class="tag">Anggota</span><p class="muted">📍 Cihideung</p><p class="muted">📻 Tape measure</p></div><div class="card mem"><div class="ava a3">I</div><h3>Ilham Pratama</h3><span class="tag">Anggota</span><p class="muted">📍 Tawang</p><p class="muted">📻 Yagi</p></div></div><p class="muted" id="kosong" hidden>Tidak ada anggota yang cocok.</p></div></section>
+</div><div class="page" data-p="registrasi" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Registrasi <em>Anggota</em></h1><p>Isi data singkat, lalu ikut latihan lacak dan lomba bareng kami.</p></div></div>
+<section><div class="wrap reg"><div><div class="head"><h2>Kenapa <em>gabung?</em></h2></div>
+<ul class="perks"><li>🦊 Ikut latihan lacak sinyal tiap pekan</li><li>🛍️ Pasang barang di Promosi Anggota</li><li>🏆 Daftar lomba fox hunt FKHI</li></ul></div>
+<form id="daftar" class="card" novalidate>
+<label>Nama lengkap<input name="nama" required placeholder="Nama kamu"></label>
+<label>Nama panggilan / call sign<input name="cs" placeholder="Opsional"></label>
+<label>Kecamatan<input name="kec" placeholder="Contoh: Cihideung"></label>
+<label>No. WhatsApp<input name="wa" inputmode="tel" placeholder="08xxxxxxxxxx"></label>
+<label>Perangkat<select name="alat"><option>HT</option><option>Rig / Mobile</option><option>Handy CB</option><option>Belum punya</option></select></label>
+<label>Pengalaman fox hunt<select name="exp"><option>Pemula</option><option>Pernah ikut</option><option>Sudah sering</option></select></label>
+<button class="btn" type="submit">Kirim Pendaftaran</button><div id="ok" role="status"></div></form></div></section>
+</div><div class="page" data-p="berita" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Kabar <em>Terbaru</em></h1><p>Cerita dari lapangan. Konten contoh, silakan ganti dengan berita asli.</p></div></div>
+<section><div class="wrap"><div class="grid">
+<article class="card"><div class="thumb">🦊</div><span class="tag f">Lomba</span><h3>Latihan Lacak Perdana di Sektor Kota</h3><p class="muted">Belasan anggota berburu satu pemancar di tengah keramaian kota.</p></article>
+<article class="card"><div class="thumb">📡</div><span class="tag">Tips</span><h3>Bikin Antena Tape Measure Murah</h3><p class="muted">Bahan meteran dan konektor, hasilnya cukup tajam untuk pemula.</p></article>
+<article class="card"><div class="thumb">🏆</div><span class="tag g">Hasil</span><h3>Juara Fox Hunt Tingkat Kota Diumumkan</h3><p class="muted">Selamat untuk para pemenang dan terima kasih untuk semua peserta.</p></article>
+</div></div></section>
+</div><div class="page" data-p="promosi" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Promosi <em>Barang Anggota</em></h1><p>Perlengkapan berburu sinyal dan kerajinan khas Tasik. Contoh produk, harga hanya ilustrasi.</p></div></div>
+<section><div class="wrap"><div class="grid">
+<div class="card"><div class="thumb">📡</div><h3>Antena Yagi 3 Elemen Lipat</h3><div class="price">Rp 275.000</div><p class="muted">Penjual: @kangdede</p><button class="btn sm" type="button">Lihat Detail</button></div>
+<div class="card"><div class="thumb">🎚️</div><h3>Attenuator Variabel</h3><div class="price">Rp 180.000</div><p class="muted">Penjual: @teh_rani</p><button class="btn sm" type="button">Lihat Detail</button></div>
+<div class="card"><div class="thumb">📻</div><h3>HT Dual Band Bekas Mulus</h3><div class="price">Rp 750.000</div><p class="muted">Penjual: @kangdede</p><button class="btn sm" type="button">Lihat Detail</button></div>
+<div class="card"><div class="thumb">☂️</div><h3>Payung Geulis Mini Souvenir</h3><div class="price">Rp 85.000</div><p class="muted">Penjual: @geulis.craft</p><button class="btn sm" type="button">Lihat Detail</button></div>
+</div></div></section>
+</div><div class="page" data-p="agenda" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Agenda <em>&amp; Lelang</em></h1><p>Jadwal lomba FKHI, event komunitas, dan lelang barang. Tanggal hanya contoh.</p></div></div>
+<section><div class="wrap"><div class="grid">
+<div class="card ev"><div class="date">17<small>JAN</small></div><div><span class="tag f">Lomba FKHI</span><h3>Fox Hunt Tingkat Kota</h3><p class="muted">Cari rubah tersembunyi, adu cepat dan cermat.</p></div></div>
+<div class="card ev"><div class="date">MGG<small>TIAP</small></div><div><span class="tag">Latihan</span><h3>Latihan Lacak Mingguan</h3><p class="muted">Asah bearing dan teknik segitiga bareng.</p></div></div>
+<div class="card ev"><div class="date">06<small>FEB</small></div><div><span class="tag">Event</span><h3>Kopdar &amp; Jalan Santai</h3><p class="muted">Keliling kota sambil bawa HT-mu.</p></div></div>
+<div class="card ev"><div class="date">21<small>FEB</small></div><div><span class="tag g">Lelang</span><h3>Lelang Amal Perangkat Radio</h3><p class="muted">Hasilnya untuk kegiatan sosial komunitas.</p></div></div>
+</div></div></section>
+</div><div class="page" data-p="panduan" hidden>
+<div class="phead"><svg class="contour" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g transform="rotate(-18 720 300)"><ellipse cx="720" cy="300" rx="70" ry="40"/><ellipse cx="720" cy="300" rx="130" ry="80"/><ellipse cx="720" cy="300" rx="195" ry="125"/><ellipse cx="720" cy="300" rx="265" ry="175"/><ellipse cx="720" cy="300" rx="340" ry="235"/></g><g transform="rotate(12 120 520)"><ellipse cx="120" cy="520" rx="60" ry="34"/><ellipse cx="120" cy="520" rx="120" ry="70"/><ellipse cx="120" cy="520" rx="190" ry="112"/></g></svg><div class="wrap"><h1>Panduan <em>Pemburu Rubah</em></h1><p>Bekal singkat untuk pemula yang baru mau lacak sinyal.</p></div></div>
+<section><div class="wrap"><div class="head"><h2>Alur <em>berburu</em></h2></div><div class="grid">
+<div class="card"><span class="num">1</span><h3>Siapkan alat</h3><p class="muted">HT, antena arah (Yagi atau tape measure), attenuator, kompas, dan peta.</p></div>
+<div class="card"><span class="num">2</span><h3>Ambil bearing</h3><p class="muted">Putar antena sampai sinyal paling kuat, catat arahnya dalam derajat.</p></div>
+<div class="card"><span class="num">3</span><h3>Pindah &amp; ulangi</h3><p class="muted">Ambil bearing dari titik lain. Perpotongan garisnya menunjuk posisi rubah.</p></div>
+<div class="card"><span class="num">4</span><h3>Dekati</h3><p class="muted">Kecilkan penguatan dengan attenuator saat sudah dekat, lalu temukan rubahnya.</p></div>
+</div></div></section>
+<section class="alt-bg"><div class="wrap"><div class="head"><h2>Istilah <em>pelacak</em></h2></div><div class="code">
+<div><b>DF</b>Direction finding, mencari arah sumber sinyal</div><div><b>Bearing</b>Arah sinyal dalam derajat</div><div><b>Null</b>Titik sinyal paling lemah pada antena</div><div><b>Attenuator</b>Peredam sinyal agar tak jenuh</div><div><b>CQ</b>Panggilan umum</div><div><b>73</b>Salam hormat</div>
+</div></div></section>
+</div></main><footer><div class="wrap"><p><strong>KFH Kota Tasikmalaya</strong></p><p>Komunitas pemburu sinyal · Priangan Timur, Jawa Barat</p><p style="opacity:.7;font-size:.85rem">© 2026 KFH Kota Tasikmalaya · Rame, rukun, rapi. Over!</p></div></footer><script>(function(){
+var m=document.getElementById('meter');if(m){for(var i=0;i<16;i++){var b=document.createElement('b');b.style.animationDelay=(i*0.08)+'s';b.style.animationDuration=(0.8+(i%5)*0.15)+'s';m.insertBefore(b,m.lastChild);}}
+var q=document.getElementById('cari');if(q){q.addEventListener('input',function(){var v=q.value.toLowerCase(),n=0;document.querySelectorAll('#alist .mem').forEach(function(c){var ok=c.textContent.toLowerCase().indexOf(v)>-1;c.hidden=!ok;if(ok)n++;});document.getElementById('kosong').hidden=n>0;});}
+var f=document.getElementById('daftar');if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=this.elements.nama.value.trim(),ok=document.getElementById('ok');ok.style.display='block';ok.textContent=n?'Terima kasih, '+n+'! Ini formulir contoh, datanya belum tersimpan di mana pun. Sambungkan ke Google Form atau backend untuk menyimpannya.':'Isi nama lengkap dulu ya.';});}
+function go(){var h=(location.hash||'#beranda').slice(1),ps=document.querySelectorAll('.page'),hit=false;ps.forEach(function(p){if(p.dataset.p===h)hit=true;});if(!hit)h='beranda';ps.forEach(function(p){p.hidden=p.dataset.p!==h;});document.querySelectorAll('nav a').forEach(function(a){if(a.dataset.p===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});window.scrollTo(0,0);}
+addEventListener('hashchange',go);go();
+})();</script></body></html>
